@@ -1,0 +1,85 @@
+================================================================================
+                    BACKEND PROJECT LANDING PAGE TEMPLATE
+================================================================================
+
+PROJECT PURPOSE:
+----------------
+This project is a professional, reusable landing page template designed to serve
+as the welcome/home page for backend API projects. When users access the base
+URL of any backend API (e.g., https://api.example.com/), instead of seeing raw
+JSON or an error, they are greeted with an informative, visually appealing
+landing page that explains the API's purpose and provides quick access to
+essential resources.
+
+PROBLEM IT SOLVES:
+------------------
+Backend APIs typically don't have user-friendly root endpoints. This template
+transforms the base URL into a professional gateway that:
+
+  - Introduces the API project to new users
+  - Displays real-time server status and health metrics
+  - Provides quick links to documentation, authentication guides, and support
+  - Credits the development team with proper attribution
+  - Offers a polished first impression for any backend project
+
+USE CASE EXAMPLE:
+-----------------
+Imagine you've developed a "Smart To-Do List API" deployed at:
+  → https://smart-todo-api.onrender.com/
+
+Without this template: Users see raw JSON like {"status": "ok"} or a 404 error.
+
+With this template: Users see a beautifully designed page explaining what the
+Smart To-Do List API does, its features, how to get started, server status,
+and links to the full API documentation.
+
+KEY FEATURES:
+-------------
+  ✓ Modern, responsive design (works on desktop and mobile)
+  ✓ Dark/Light theme toggle with smooth transitions
+  ✓ Sticky sidebar with Server Status & Quick Links (desktop)
+  ✓ Slide-in panel for mobile devices
+  ✓ Development team section with social links
+  ✓ Comprehensive footer with resources and FAQ links
+  ✓ Easy to customize for any backend project
+  ✓ No build tools required - pure HTML, CSS, JavaScript
+
+TECHNOLOGY STACK:
+-----------------
+  • HTML5 - Semantic structure
+  • CSS3 - Custom properties (CSS variables) for theming
+  • TailwindCSS (CDN) - Utility classes for rapid styling
+  • Font Awesome (CDN) - Icons for social links and UI elements
+  • Vanilla JavaScript - Theme toggle and mobile sidebar functionality
+
+TARGET AUDIENCE:
+----------------
+  1. Backend Developers - Deploy alongside their APIs
+  2. API Product Teams - Provide a professional entry point
+  3. DevOps Engineers - Quick status page for deployed services
+  4. Open Source Maintainers - Welcome page for API projects
+
+HOW TO USE:
+-----------
+  1. Clone or copy the index.html file
+  2. Replace placeholder content:
+     - Project name and version
+     - Description and features list
+     - Documentation URLs
+     - Developer information
+     - Server status details
+  3. Deploy alongside your backend API's static files
+  4. Configure your web server to serve index.html at the root URL
+
+CUSTOMIZATION POINTS:
+---------------------
+  • Line 309: Project name
+  • Line 310: Version badge
+  • Lines 326-349: Project description and features
+  • Lines 354-389: Server status and quick links
+  • Lines 395-505: Developer team table
+  • Lines 510-543: Footer content
+
+================================================================================
+                         Built with ❤️ for Backend Developers
+================================================================================
